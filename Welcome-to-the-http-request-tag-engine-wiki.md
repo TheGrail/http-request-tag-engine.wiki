@@ -1,4 +1,3 @@
-Welcome to the http-request-tag-engine wiki!
 # HttpRequestTagEngine
 
 #### 1. 总体框架
